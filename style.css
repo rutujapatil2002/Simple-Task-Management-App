@@ -1,0 +1,130 @@
+ body.light-mode {
+        background: linear-gradient(135deg, #d5c4f7, #e8d9fc);
+        color: #333;
+      }
+
+      body.dark-mode {
+        background: linear-gradient(135deg, #1a0638, #52057b);
+        color: #fff;
+      }
+
+      /* ---------- Center Card Wrapper ---------- */
+      .app-wrapper {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      /* ---------- Glass Card ---------- */
+      .glass-card {
+        width: 420px;
+        max-height: 90vh;
+        padding: 25px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        overflow-y: auto;
+      }
+
+      .glass-card::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      .glass-card::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.3);
+        border-radius: 10px;
+      }
+
+      /* ---------- Task Card ---------- */
+      .task-card {
+        background: rgba(255, 255, 255, 0.12);
+        padding: 12px;
+        border-radius: 10px;
+        backdrop-filter: blur(5px);
+        margin-bottom: 12px;
+        cursor: grab;
+        user-select: none;
+      }
+
+      .task-card:active {
+        cursor: grabbing;
+      }
+
+      .task-card:hover {
+        background: rgba(255, 255, 255, 0.22);
+      }
+
+      /* ---------- Drop Zone ---------- */
+      .drop-zone {
+        min-height: 80px;
+        padding: 10px;
+        border-radius: 10px;
+        transition: background 0.2s;
+      }
+
+      .drop-zone.drag-over {
+        background: rgba(255, 255, 255, 0.25);
+      }
+
+      /* ---------- Toast ---------- */
+      #toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #000;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        opacity: 0;
+        transition: opacity 0.4s;
+        pointer-events: none;
+        z-index: 2000;
+      }
+
+      /* Icon Buttons */
+      .icon-btn {
+        background: transparent;
+        border: none;
+        padding: 6px 8px;
+        cursor: pointer;
+        border-radius: 6px;
+        font-size: 1.1rem;
+        transition: 0.2s;
+        color: inherit;
+      }
+
+      .icon-btn:hover {
+        background: rgba(0, 0, 0, 0.08);
+      }
+
+      .dark-mode .icon-btn:hover {
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      /* Edit/Delete Hover Colors */
+      .edit-btn:hover {
+        color: #670e60;
+      }
+
+      .delete-btn:hover {
+        color: #dc3545;
+      }
+
+      /* ---------- Theme Icon Colors ---------- */
+      #themeBtn i {
+        font-size: 1.3rem;
+        transition: 0.3s;
+      }
+
+      /* Light Mode = moon icon (purple) */
+      .light-mode #themeBtn i {
+        color: #4b006e;
+      }
+
+      /* Dark Mode = sun icon (gold) */
+      .dark-mode #themeBtn i {
+        color: #ffce45;
+      }
